@@ -1,7 +1,7 @@
 # How to use react router in react-rails?
 solution of [origamih](https://github.com/origamih) from [this issue](https://github.com/reactjs/react-rails/issues/472#issuecomment-253776973)
 
-1. Download the React-router library https://unpkg.com/react-router/umd/react-router.min.js  
+1. Download the React-router library https://cdnjs.cloudflare.com/ajax/libs/react-router/3.0.5/ReactRouter.min.js  
 Put it in vendor/assets/javascripts, require it in application.js  
 Or you can put it in app/assets/javascript (no need to require)  
 2. Define the essential React-router variables some where in those javascript asset files.
