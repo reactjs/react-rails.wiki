@@ -13,6 +13,8 @@ var Link = ReactRouter.Link;
 var IndexRoute = ReactRouter.IndexRoute;
 var IndexLink = ReactRouter.IndexLink;
 var IndexRedirect = ReactRouter.IndexRedirect;
+var hashHistory = ReactRouter.hashHistory;
+var browserHistory = ReactRouter.browserHistory;
 ```
 3. Add the react_component helper into your view, says the component is ReactHome, this will render the Router component
 ```ejs
@@ -23,7 +25,7 @@ var IndexRedirect = ReactRouter.IndexRedirect;
 var ReactHome = React.createClass({
   render() {
     return (
-      <Router>
+      <Router history={hashHistory}>
         <Route path="/" component={your_react_component}>
         </Route>
       </Router>
