@@ -1,4 +1,4 @@
-This guide works on Webpacker 3
+This guide works on Webpacker 3, based on https://github.com/BookOfGreg/react-rails-example-app/pull/1/files
 
 Add the cjsx loader to your package.json.
 ```bash
@@ -23,7 +23,7 @@ module.exports = environment
 ```
 
 Create your coffee file.
-The generators for coffeescript will be updated to this style in #792
+The generators for coffeescript will be updated to this style in [#792](https://github.com/reactjs/react-rails/pull/792)
 >app/javascript/components/Todo.coffee
 ```Coffeescript
 import React from 'react'
