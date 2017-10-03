@@ -1,6 +1,6 @@
 This guide works on Webpacker 3, based on https://github.com/BookOfGreg/react-rails-example-app/pull/1/files
 
-Add the cjsx loader to your package.json.
+1. Add the cjsx loader to your package.json.
 ```bash
 yarn add cjsx-loader
 ```
@@ -9,7 +9,7 @@ If you're on older versions of Webpacker you may need to add the coffee-loader a
 yarn add coffee-loader
 ```
 
-Add the loaders to webpack.
+2. Add the loaders to webpack.
 >config/webpack/environment.js
 ```javascript
 const { environment } = require('@rails/webpacker')
@@ -22,7 +22,7 @@ environment.loaders.set('coffee', {
 module.exports = environment
 ```
 
-Create your coffee file.
+3. Create your coffee file.
 The generators for coffeescript will be updated to this style in [#792](https://github.com/reactjs/react-rails/pull/792)
 >app/javascript/components/Todo.coffee
 ```Coffeescript
@@ -41,7 +41,7 @@ class Todo extends React.Component
 export default Todo
 ```
 
-Render out your new Coffee + JSX component!
+4. Render out your new Coffee + JSX component!
 >app/views/controller/action.html.erb
 ```html
 <%= react_component 'Todo', { task: 'A working coffee component' } %>
