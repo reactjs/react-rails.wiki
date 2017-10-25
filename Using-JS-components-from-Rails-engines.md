@@ -74,6 +74,6 @@ This configuration assumes source code under `package/src`, however feel free to
 
 Build the components using `yarn build`.
 
-If open source, you can publish the package via NPM and `yarn add @user/engine` it to your main app. Alternatively you can simply store the built JS in the GitHub repo and `yarn add` the package from the repo in your main app.
+If open source, you can publish the package via NPM and `yarn add @user/engine` it to your main app. Alternatively you can simply store the built JS in the GitHub repo and `yarn add git+https://github.com/user/engine.git` the package from the repo in your main app.
 
 In development, it is possible to use combination of `yarn link` and `yarn build --watch` in the engine dir and `yarn link @user/engine` in the main app dir to have the engine's JS code automatically rebuilt on update and changes visible in the main app.
