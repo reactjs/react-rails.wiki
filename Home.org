@@ -1,7 +1,9 @@
 Welcome to the react-rails wiki!
 
-Find out useful things that you can do with React-Rails
+Find out useful things that you can do with React-Rails!
 
-[[https://github.com/reactjs/react-rails/wiki/React-Rails,-Coffeescript,-JSX-and-Webpacker][Mixing CoffeeScript and JSX using React-Rails]]
+Mixing [[https://github.com/reactjs/react-rails/wiki/React-Rails,-Coffeescript,-JSX-and-Webpacker][CoffeeScript and JSX using React-Rails]]
 
-[[https://github.com/reactjs/react-rails/wiki/Using-JS-components-from-Rails-engines][Using JS components from Rails engines]]
+Load [[https://github.com/reactjs/react-rails/wiki/Using-JS-components-from-Rails-engines][JS components from Rails::Engines]]
+
+Use [[https://github.com/reactjs/react-rails/wiki/Using-react-router][React Router]]
