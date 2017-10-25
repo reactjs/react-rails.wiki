@@ -1,6 +1,6 @@
 Welcome to the react-rails wiki!
 
-Find out useful things that you can do with React-Rails!
+Find out useful integrations that you can do with React-Rails!
 
 Mixing [[https://github.com/reactjs/react-rails/wiki/React-Rails,-Coffeescript,-JSX-and-Webpacker][CoffeeScript and JSX using React-Rails]]
 
