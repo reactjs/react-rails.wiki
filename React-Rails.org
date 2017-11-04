@@ -1,6 +1,7 @@
-Welcome to the react-rails wiki!
+Welcome to the React-Rails wiki!
 
 Find out useful integrations that you can do with React-Rails!
+Please feel free to contribute to the Wiki, it helps a bunch! Follow our Code of Conduct ❤️
 
 ** How To's
 
