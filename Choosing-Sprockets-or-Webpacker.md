@@ -1,8 +1,8 @@
 Based on discussion in [#813](https://github.com/reactjs/react-rails/issues/813)
 
-
 Below are some simplified discussion points about Sprockets VS Webpacker.
-In general I believe the community is moving towards Webpacker over time, especially for larger apps and teams. It's easily possible however to have only JS in Webpacker and CSS+Images in Sprockets with no issue. I'd not recommend having components split between sprockets and Webpacker if any component one one side references one on the other.
+
+In general I believe the community is moving towards Webpacker over time, especially for larger apps and teams. It's easily possible however to have only JS in Webpacker and CSS+Images in Sprockets with no issue. I'd not recommend having components split between Sprockets and Webpacker if any component one one side references one on the other.
 
 ## Why would I choose the default Asset Pipeline, Sprockets?
 * If I have a simple rails app
