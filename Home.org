@@ -14,3 +14,5 @@ Please feel free to contribute to the Wiki, it helps a bunch! Follow our Code of
 - [[https://github.com/reactjs/react-rails/wiki/Performance][Benchmark Performance]] of React-Rails
 
 - [[https://github.com/reactjs/react-rails/wiki/Choosing-Sprockets-or-Webpacker][Choose between Sprockets and Webpacker]]
+
+- [[https://github.com/reactjs/react-rails/wiki/How-to:-Stop-listening-to-events][Stop the UJS from automatically mounting on specific events]]
