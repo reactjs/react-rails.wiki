@@ -23,7 +23,7 @@ Wrap specific components using the Rails view-helper in a [call to benchmark](ht
 ```
 
 If you want to measure all components, you may want to wrap the render_component view-helper itself.
-```
+```rb
 def render_component name, props, prerender
   benchmark("Component #{name}") do
     react_component name, props, prerender: prerender
